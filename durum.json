@@ -68,8 +68,10 @@
   "mesaj": ""
  },
  "mwuao1nt9y64ui:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1795888623
+  "guncel": 1795888634,
+  "medya": "18033446066863245",
+  "mesaj": ""
  }
 }
