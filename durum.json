@@ -35,10 +35,11 @@
   "mesaj": ""
  },
  "mwuao1ntrrzq86:post": {
-  "durum": "gonderiliyor",
-  "mesaj": "Saati 6 saatten fazla geçti; “Şimdi yayınla” ile gönderilebilir.",
+  "durum": "ok",
+  "mesaj": "",
   "kim": "elle",
-  "guncel": 1795978924
+  "guncel": 1795978949,
+  "medya": "17919754461471507"
  },
  "mwuao1ntrrzq86:story0": {
   "durum": "kacti",
