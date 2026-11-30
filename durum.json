@@ -98,8 +98,10 @@
   "mesaj": ""
  },
  "mwuao1nt72nc0r:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796059817
+  "guncel": 1796059843,
+  "medya": "18122542153950287",
+  "mesaj": ""
  }
 }
