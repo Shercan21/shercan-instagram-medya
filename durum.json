@@ -133,8 +133,10 @@
   "mesaj": ""
  },
  "vidgazanim1:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796146817
+  "guncel": 1796146881,
+  "medya": "18135061831841513",
+  "mesaj": ""
  }
 }
