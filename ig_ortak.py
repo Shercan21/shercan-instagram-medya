@@ -128,7 +128,8 @@ def paylas_url(ig_id, token, tur, urller, aciklama=''):
     elif tur == 'story':
         cid = _konteyner(ig_id, token, urller[0], media_type='STORIES')
     elif tur == 'reels':
-        ek = {'media_type': 'REELS', 'caption': aciklama, 'share_to_feed': 'true'}
+        # Atölye Reels'leri yapay zekâ sesiyle anlatılıyor: Meta gerçekçi YZ sesi için "Yapay zekâ bilgisi" etiketi istiyor
+        ek = {'media_type': 'REELS', 'caption': aciklama, 'share_to_feed': 'true', 'is_ai_generated': 'true'}
         if len(urller) > 1: ek['cover_url'] = urller[1]
         cid = _konteyner(ig_id, token, urller[0], **ek)
     else:
