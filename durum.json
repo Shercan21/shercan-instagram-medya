@@ -140,9 +140,11 @@
   "mesaj": ""
  },
  "altdis9kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796222069
+  "guncel": 1796222183,
+  "medya": "17911738407329131",
+  "mesaj": ""
  },
  "altdis9pos:post": {
   "durum": "ok",
