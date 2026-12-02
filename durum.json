@@ -161,8 +161,10 @@
   "mesaj": ""
  },
  "altdis9ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796222155
+  "guncel": 1796222230,
+  "medya": "18029083166922698",
+  "mesaj": ""
  }
 }
