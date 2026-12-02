@@ -203,8 +203,10 @@
   "mesaj": ""
  },
  "mlz9kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796228893
+  "guncel": 1796229014,
+  "medya": "18137268824495406",
+  "mesaj": ""
  }
 }
