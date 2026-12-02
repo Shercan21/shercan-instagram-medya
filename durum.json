@@ -168,8 +168,10 @@
   "mesaj": ""
  },
  "alan9kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796228366
+  "guncel": 1796228507,
+  "medya": "18137859523591055",
+  "mesaj": ""
  }
 }
