@@ -231,8 +231,10 @@
   "mesaj": ""
  },
  "alim9kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796229182
+  "guncel": 1796229311,
+  "medya": "18200148814392309",
+  "mesaj": ""
  }
 }
