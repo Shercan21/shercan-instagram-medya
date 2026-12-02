@@ -280,9 +280,11 @@
   "mesaj": ""
  },
  "gun9kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796232535
+  "guncel": 1796232660,
+  "medya": "18107946350639828",
+  "mesaj": ""
  },
  "mxmx3bqj2lrd87:post": {
   "durum": "ok",
