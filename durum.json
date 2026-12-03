@@ -512,8 +512,10 @@
   "mesaj": ""
  },
  "mxmx3bqj2lrd87:story1": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796319001
+  "guncel": 1796319023,
+  "medya": "17921597424494789",
+  "mesaj": ""
  }
 }
