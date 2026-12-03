@@ -458,5 +458,10 @@
   "durum": "gonderiliyor",
   "kim": "bilgisayar",
   "guncel": 1796275248
+ },
+ "s10l5pos:post": {
+  "durum": "gonderiliyor",
+  "kim": "github",
+  "guncel": 1796275297
  }
 }
