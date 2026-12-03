@@ -421,5 +421,10 @@
   "durum": "gonderiliyor",
   "kim": "elle",
   "guncel": 1796275065
+ },
+ "s10l4kar:post": {
+  "durum": "gonderiliyor",
+  "kim": "bilgisayar",
+  "guncel": 1796275070
  }
 }
