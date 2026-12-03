@@ -420,9 +420,11 @@
   "mesaj": ""
  },
  "s10l6kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796275065
+  "guncel": 1796275194,
+  "medya": "18132447595925163",
+  "mesaj": ""
  },
  "s10l4kar:post": {
   "durum": "ok",
