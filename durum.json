@@ -322,8 +322,10 @@
   "mesaj": ""
  },
  "s10l3pos:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796274037
+  "guncel": 1796274062,
+  "medya": "18124768216947293",
+  "mesaj": ""
  }
 }
