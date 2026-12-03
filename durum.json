@@ -413,9 +413,11 @@
   "mesaj": ""
  },
  "s10l6pos:story0": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796275062
+  "guncel": 1796275082,
+  "medya": "18039366038885337",
+  "mesaj": ""
  },
  "s10l6kar:post": {
   "durum": "gonderiliyor",
