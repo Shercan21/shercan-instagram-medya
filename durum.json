@@ -399,9 +399,11 @@
   "mesaj": ""
  },
  "s10l3ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796274984
+  "guncel": 1796275067,
+  "medya": "18024025730984135",
+  "mesaj": ""
  },
  "s10l6pos:post": {
   "durum": "ok",
