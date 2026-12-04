@@ -540,8 +540,10 @@
   "mesaj": ""
  },
  "vidhizsicak1:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1796406635
+  "guncel": 1796406697,
+  "medya": "18120770789047168",
+  "mesaj": ""
  }
 }
