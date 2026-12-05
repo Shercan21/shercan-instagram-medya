@@ -561,8 +561,10 @@
   "mesaj": ""
  },
  "mxmx3bqj2l2tpi:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1796493033
+  "guncel": 1796493062,
+  "medya": "18148755745515847",
+  "mesaj": ""
  }
 }
