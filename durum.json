@@ -554,8 +554,10 @@
   "mesaj": ""
  },
  "s10l7pos:story0": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1796487656
+  "guncel": 1796487666,
+  "medya": "18173343505470980",
+  "mesaj": ""
  }
 }
