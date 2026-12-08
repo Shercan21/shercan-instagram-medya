@@ -603,8 +603,10 @@
   "mesaj": ""
  },
  "s9ptree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1796742016
+  "guncel": 1796742132,
+  "medya": "18120158855520350",
+  "mesaj": ""
  }
 }
