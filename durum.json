@@ -652,8 +652,10 @@
   "mesaj": ""
  },
  "s11hz1ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1796838633
+  "guncel": 1796838753,
+  "medya": "17909324229352599",
+  "mesaj": ""
  }
 }
