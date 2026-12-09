@@ -631,8 +631,10 @@
   "mesaj": ""
  },
  "s11e1pos:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1796821007
+  "guncel": 1796821027,
+  "medya": "18218299288364748",
+  "mesaj": ""
  }
 }
