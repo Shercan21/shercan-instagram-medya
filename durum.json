@@ -701,8 +701,10 @@
   "mesaj": ""
  },
  "s11e2kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1797062759
+  "guncel": 1797062877,
+  "medya": "18137139373818812",
+  "mesaj": ""
  }
 }
