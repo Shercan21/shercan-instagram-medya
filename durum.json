@@ -736,8 +736,10 @@
   "mesaj": ""
  },
  "s10d3ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797181210
+  "guncel": 1797181390,
+  "medya": "18105852644064339",
+  "mesaj": ""
  }
 }
