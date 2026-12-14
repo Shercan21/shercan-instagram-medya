@@ -764,9 +764,9 @@
   "mesaj": ""
  },
  "s10k1ree:reels": {
-  "durum": "hata",
+  "durum": "gonderiliyor",
   "kim": "bilgisayar",
-  "guncel": 1797269368,
+  "guncel": 1797269392,
   "mesaj": "The read operation timed out",
   "deneme": 1
  }
