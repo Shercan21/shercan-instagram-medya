@@ -807,8 +807,10 @@
   "mesaj": ""
  },
  "d11r1pos:story0": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797348640
+  "guncel": 1797348658,
+  "medya": "18288403912295664",
+  "mesaj": ""
  }
 }
