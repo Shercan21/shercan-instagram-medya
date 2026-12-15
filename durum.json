@@ -814,8 +814,10 @@
   "mesaj": ""
  },
  "s10l8kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797350411
+  "guncel": 1797350524,
+  "medya": "18110670596346913",
+  "mesaj": ""
  }
 }
