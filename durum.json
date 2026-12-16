@@ -877,8 +877,10 @@
   "mesaj": ""
  },
  "s10k3ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1797441637
+  "guncel": 1797441773,
+  "medya": "17949690351382809",
+  "mesaj": ""
  }
 }
