@@ -856,8 +856,10 @@
   "mesaj": ""
  },
  "s10l8pos:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1797438037
+  "guncel": 1797438049,
+  "medya": "18119036215844537",
+  "mesaj": ""
  }
 }
