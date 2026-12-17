@@ -926,8 +926,10 @@
   "mesaj": ""
  },
  "s10l8ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1797524440
+  "guncel": 1797524501,
+  "medya": "18078305009769977",
+  "mesaj": ""
  }
 }
