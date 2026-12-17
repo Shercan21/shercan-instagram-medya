@@ -919,8 +919,10 @@
   "mesaj": ""
  },
  "d11r2pos:story0": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1797522656
+  "guncel": 1797522667,
+  "medya": "18443031937194116",
+  "mesaj": ""
  }
 }
