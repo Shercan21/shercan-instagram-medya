@@ -996,8 +996,10 @@
   "mesaj": ""
  },
  "rss10ys2c7cdc54:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797692560
+  "guncel": 1797692696,
+  "medya": "18015268220822104",
+  "mesaj": ""
  }
 }
