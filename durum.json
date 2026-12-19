@@ -1031,8 +1031,10 @@
   "mesaj": ""
  },
  "rss10gz2ozellikab80:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797703206
+  "guncel": 1797703344,
+  "medya": "18482104327185094",
+  "mesaj": ""
  }
 }
