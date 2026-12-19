@@ -1003,8 +1003,10 @@
   "mesaj": ""
  },
  "vidmxszk0cs:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797692699
+  "guncel": 1797692765,
+  "medya": "18004598091043331",
+  "mesaj": ""
  }
 }
