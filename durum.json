@@ -1073,8 +1073,10 @@
   "mesaj": ""
  },
  "s9e9ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1797865218
+  "guncel": 1797865318,
+  "medya": "18124186426974413",
+  "mesaj": ""
  }
 }
