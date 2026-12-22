@@ -1108,8 +1108,10 @@
   "mesaj": ""
  },
  "s10l9kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1797956443
+  "guncel": 1797956505,
+  "medya": "18123599882066678",
+  "mesaj": ""
  }
 }
