@@ -1143,8 +1143,10 @@
   "mesaj": ""
  },
  "s10l9pos:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798041613
+  "guncel": 1798041632,
+  "medya": "18139130977765888",
+  "mesaj": ""
  }
 }
