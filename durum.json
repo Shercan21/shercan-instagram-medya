@@ -1171,8 +1171,10 @@
   "mesaj": ""
  },
  "rsrkfoydm54f2:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798048821
+  "guncel": 1798048911,
+  "medya": "18106954745060731",
+  "mesaj": ""
  }
 }
