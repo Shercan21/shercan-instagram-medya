@@ -1164,8 +1164,10 @@
   "mesaj": ""
  },
  "s11hf3ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798047010
+  "guncel": 1798047111,
+  "medya": "18142160039499464",
+  "mesaj": ""
  }
 }
