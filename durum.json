@@ -1227,8 +1227,10 @@
   "mesaj": ""
  },
  "s11hf5ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798219803
+  "guncel": 1798219929,
+  "medya": "18115041203220582",
+  "mesaj": ""
  }
 }
