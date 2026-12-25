@@ -1241,8 +1241,10 @@
   "mesaj": ""
  },
  "rsrkfoy94bac:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798221676
+  "guncel": 1798221717,
+  "medya": "18122396579099063",
+  "mesaj": ""
  }
 }
