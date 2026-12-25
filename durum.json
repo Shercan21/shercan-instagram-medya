@@ -1234,9 +1234,11 @@
   "mesaj": ""
  },
  "kkreklamsinav01:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "elle",
-  "guncel": 1798221653
+  "guncel": 1798221695,
+  "medya": "18609155527069434",
+  "mesaj": ""
  },
  "rsrkfoy94bac:reels": {
   "durum": "gonderiliyor",
