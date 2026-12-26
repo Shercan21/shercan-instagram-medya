@@ -1276,10 +1276,11 @@
   "mesaj": ""
  },
  "rss10gnnicelcca9:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798308062,
-  "mesaj": "Instagram medyayı işleyemedi: Error: Media upload has failed with error code 2207077",
-  "deneme": 1
+  "guncel": 1798308160,
+  "mesaj": "",
+  "deneme": 1,
+  "medya": "18165854131506164"
  }
 }
