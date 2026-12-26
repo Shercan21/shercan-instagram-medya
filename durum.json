@@ -1276,8 +1276,10 @@
   "mesaj": ""
  },
  "rss10gnnicelcca9:reels": {
-  "durum": "gonderiliyor",
+  "durum": "hata",
   "kim": "bilgisayar",
-  "guncel": 1798308021
+  "guncel": 1798308038,
+  "mesaj": "Instagram medyayı işleyemedi: Error: Media upload has failed with error code 2207077",
+  "deneme": 1
  }
 }
