@@ -1291,8 +1291,10 @@
   "mesaj": ""
  },
  "rss9kv2polar8428:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798389019
+  "guncel": 1798389119,
+  "medya": "18664923997040868",
+  "mesaj": ""
  }
 }
