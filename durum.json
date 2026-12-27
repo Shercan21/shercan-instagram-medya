@@ -1298,8 +1298,10 @@
   "mesaj": ""
  },
  "s11hf7ree:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798392617
+  "guncel": 1798392700,
+  "medya": "18023695892953791",
+  "mesaj": ""
  }
 }
