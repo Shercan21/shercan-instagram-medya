@@ -1361,8 +1361,10 @@
   "mesaj": ""
  },
  "s10l10kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798560010
+  "guncel": 1798560078,
+  "medya": "18038081882930517",
+  "mesaj": ""
  }
 }
