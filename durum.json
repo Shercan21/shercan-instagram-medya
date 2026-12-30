@@ -1401,5 +1401,10 @@
   "guncel": 1798633263,
   "medya": "17923647555552684",
   "mesaj": ""
+ },
+ "oz10_1:post": {
+  "durum": "gonderiliyor",
+  "kim": "bilgisayar",
+  "guncel": 1798634949
  }
 }
