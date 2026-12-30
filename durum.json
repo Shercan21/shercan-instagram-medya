@@ -1410,8 +1410,10 @@
   "mesaj": ""
  },
  "oz11_1:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798635606
+  "guncel": 1798635620,
+  "medya": "18123841817611702",
+  "mesaj": ""
  }
 }
