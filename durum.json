@@ -1492,5 +1492,10 @@
   "guncel": 1798723260,
   "medya": "18123474940997128",
   "mesaj": ""
+ },
+ "oz12_2:post": {
+  "durum": "gonderiliyor",
+  "kim": "github",
+  "guncel": 1798725043
  }
 }
