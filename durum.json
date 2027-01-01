@@ -1571,8 +1571,10 @@
   "mesaj": ""
  },
  "s10l11kar:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1798820440
+  "guncel": 1798820497,
+  "medya": "17920247139579922",
+  "mesaj": ""
  }
 }
