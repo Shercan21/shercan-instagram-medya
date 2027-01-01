@@ -1557,8 +1557,10 @@
   "mesaj": ""
  },
  "oz11_3:post": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "github",
-  "guncel": 1798809640
+  "guncel": 1798809653,
+  "medya": "18143400760638382",
+  "mesaj": ""
  }
 }
