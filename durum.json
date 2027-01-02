@@ -1641,8 +1641,10 @@
   "mesaj": ""
  },
  "rss9enelektronegatif17e9:reels": {
-  "durum": "gonderiliyor",
+  "durum": "ok",
   "kim": "bilgisayar",
-  "guncel": 1798907429
+  "guncel": 1798907549,
+  "medya": "17933364786241188",
+  "mesaj": ""
  }
 }
